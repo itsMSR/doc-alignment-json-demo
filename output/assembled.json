@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Purchase Requisition Approval application enables employees to submit purchase requisitions directly from their mobile device or the Fiori Launchpad."
+        }
+      ],
+      "source_heading": "About the App",
+      "confidence": "high (heading explicit in source JSON)"
+    },
+    {
+      "heading": "Field Descriptions",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Field Name",
+              "Description",
+              "Mandatory"
+            ],
+            [
+              "Requisition Number",
+              "Auto-generated unique identifier",
+              "Yes"
+            ],
+            [
+              "Cost Center",
+              "Cost center to be charged",
+              "Yes"
+            ],
+            [
+              "Approver",
+              "Assigned approver for the requisition",
+              "Yes"
+            ]
+          ]
+        }
+      ],
+      "source_heading": "Field Reference",
+      "confidence": "high (heading explicit in source JSON)"
+    },
+    {
+      "heading": "Notes and Limitations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Requisitions above $50,000 require two-level approval",
+            "The app does not support bulk requisition upload",
+            "Attachments are limited to 10MB per file"
+          ]
+        }
+      ],
+      "source_heading": "Limitations",
+      "confidence": "high (heading explicit in source JSON)"
+    }
+  ],
+  "dropped": [
+    "Prerequisites",
+    "Configuration Steps",
+    "Step-by-Step Usage",
+    "Troubleshooting"
+  ]
+}

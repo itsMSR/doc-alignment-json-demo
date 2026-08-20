@@ -1,0 +1,38 @@
+[
+  {
+    "heading": "Limitations",
+    "content": [
+      {
+        "type": "bullets",
+        "items": [
+          "Requisitions above $50,000 require two-level approval",
+          "The app does not support bulk requisition upload",
+          "Attachments are limited to 10MB per file"
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Field Reference",
+    "content": [
+      {
+        "type": "table",
+        "rows": [
+          ["Field Name", "Description", "Mandatory"],
+          ["Requisition Number", "Auto-generated unique identifier", "Yes"],
+          ["Cost Center", "Cost center to be charged", "Yes"],
+          ["Approver", "Assigned approver for the requisition", "Yes"]
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "About the App",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The Purchase Requisition Approval application enables employees to submit purchase requisitions directly from their mobile device or the Fiori Launchpad."
+      }
+    ]
+  }
+]

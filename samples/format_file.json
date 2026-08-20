@@ -1,0 +1,102 @@
+[
+  {
+    "heading": "Overview",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The Purchase Requisition Approval application enables employees to submit purchase requisitions directly from their mobile device or the Fiori Launchpad. Requisitions are routed automatically to the correct approver based on cost center and requisition value, reducing manual follow-up and approval delays."
+      }
+    ]
+  },
+  {
+    "heading": "Prerequisites",
+    "content": [
+      {
+        "type": "bullets",
+        "items": [
+          "SAP GUI or Fiori Launchpad access",
+          "Assigned role: Requisitioner or Approver",
+          "Valid cost center assignment in the employee master record",
+          "Company code activated for the requisition workflow"
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Configuration Steps",
+    "content": [
+      {
+        "type": "numbered",
+        "items": [
+          "Log in to SAP GUI with administrator credentials",
+          "Navigate to transaction code SPRO",
+          "Activate the Purchase Requisition workflow for the relevant company code",
+          "Assign approval limits to each approver role",
+          "Save and transport the configuration"
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Field Descriptions",
+    "content": [
+      {
+        "type": "table",
+        "rows": [
+          ["Field Name", "Description", "Mandatory"],
+          ["Requisition Number", "Auto-generated unique identifier", "Yes"],
+          ["Cost Center", "Cost center to be charged", "Yes"],
+          ["Material/Service Description", "Description of the item or service requested", "Yes"],
+          ["Quantity", "Number of units requested", "Yes"],
+          ["Delivery Date", "Requested delivery date", "No"],
+          ["Approver", "Assigned approver for the requisition", "Yes"]
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Step-by-Step Usage",
+    "content": [
+      {
+        "type": "numbered",
+        "items": [
+          "Open the app and select \"New Requisition\"",
+          "Fill in the required fields",
+          "Attach supporting documents if needed",
+          "Submit for approval",
+          "Approver receives a notification and reviews the requisition",
+          "Approver approves or rejects the requisition with comments",
+          "Requisitioner receives a status update notification"
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Notes and Limitations",
+    "content": [
+      {
+        "type": "bullets",
+        "items": [
+          "Requisitions above $50,000 require two-level approval",
+          "The app does not support bulk requisition upload",
+          "Attachments are limited to 10MB per file",
+          "Rejected requisitions cannot be resubmitted; a new requisition must be created"
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Troubleshooting",
+    "content": [
+      {
+        "type": "table",
+        "rows": [
+          ["Issue", "Fix"],
+          ["\"Submit\" button is disabled", "Ensure all mandatory fields are filled in before submitting."],
+          ["Approver not receiving notifications", "Check notification settings in the user profile."],
+          ["Requisition stuck in \"Pending\" status", "Verify the approver role assignment in SPRO."]
+        ]
+      }
+    ]
+  }
+]

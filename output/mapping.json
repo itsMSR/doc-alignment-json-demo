@@ -1,0 +1,61 @@
+{
+  "mapping": {
+    "Notes and Limitations": {
+      "heading": "Limitations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Requisitions above $50,000 require two-level approval",
+            "The app does not support bulk requisition upload",
+            "Attachments are limited to 10MB per file"
+          ]
+        }
+      ],
+      "confidence": "high (heading explicit in source JSON)"
+    },
+    "Field Descriptions": {
+      "heading": "Field Reference",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Field Name",
+              "Description",
+              "Mandatory"
+            ],
+            [
+              "Requisition Number",
+              "Auto-generated unique identifier",
+              "Yes"
+            ],
+            [
+              "Cost Center",
+              "Cost center to be charged",
+              "Yes"
+            ],
+            [
+              "Approver",
+              "Assigned approver for the requisition",
+              "Yes"
+            ]
+          ]
+        }
+      ],
+      "confidence": "high (heading explicit in source JSON)"
+    },
+    "Overview": {
+      "heading": "About the App",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Purchase Requisition Approval application enables employees to submit purchase requisitions directly from their mobile device or the Fiori Launchpad."
+        }
+      ],
+      "confidence": "high (heading explicit in source JSON)"
+    }
+  },
+  "unmatched": [],
+  "collisions": []
+}
